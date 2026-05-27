@@ -1,0 +1,510 @@
+<!DOCTYPE html>
+<html lang="es" class="light">
+<head>
+    <meta charset="utf-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>GLAM DEALS | Design System & Prototype Hub</title>
+    <!-- Tailwind CSS with form and container plugins -->
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <!-- Google Fonts: Bodoni Moda (Editorial Serif) & Hanken Grotesk (Functional Sans-Serif) -->
+    <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,wght@0,400..900;1,400..900&family=Hanken+Grotesk:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet"/>
+    <!-- Material Symbols for icons -->
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+    
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "urgent-red": "#E63946",
+                        "deep-onyx": "#121212",
+                        "muted-silver": "#E5E5E5",
+                        "success-green": "#2D6A4F",
+                        "sale-gold": "#D4AF37",
+                        "background": "#fff8f7",
+                        "surface": "#fff8f7",
+                        "surface-container": "#ffe9e8",
+                        "surface-container-low": "#fff0ef",
+                        "surface-container-high": "#ffe1e0",
+                        "surface-container-highest": "#f9dcda",
+                        "primary": "#b7102a",
+                        "secondary": "#5f5e5e",
+                        "on-surface": "#271717",
+                        "on-surface-variant": "#5b403f",
+                        "outline": "#8f6f6e"
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    fontFamily: {
+                        "display-lg": ["Bodoni Moda", "serif"],
+                        "headline-lg": ["Bodoni Moda", "serif"],
+                        "headline-md": ["Bodoni Moda", "serif"],
+                        "body-lg": ["Hanken Grotesk", "sans-serif"],
+                        "body-md": ["Hanken Grotesk", "sans-serif"],
+                        "price-display": ["Hanken Grotesk", "sans-serif"],
+                        "label-caps": ["Hanken Grotesk", "sans-serif"],
+                        "label-sm": ["Hanken Grotesk", "sans-serif"]
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            background-color: #fff8f7;
+            color: #271717;
+            font-family: 'Hanken Grotesk', sans-serif;
+            scroll-behavior: smooth;
+        }
+        .editorial-border {
+            border-color: #E5E5E5;
+        }
+        /* Custom animations */
+        @keyframes fadeUp {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .animate-fade-up {
+            animation: fadeUp 0.8s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+        }
+        .delay-100 { animation-delay: 100ms; }
+        .delay-200 { animation-delay: 200ms; }
+        .delay-300 { animation-delay: 300ms; }
+        
+        /* Glassmorphism preview */
+        .glass-card {
+            background: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(229, 229, 229, 0.5);
+        }
+        /* Hide scrollbars but keep scrolling */
+        .hide-scrollbar::-webkit-scrollbar { display: none; }
+        .hide-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    </style>
+</head>
+<body class="bg-background text-on-surface selection:bg-urgent-red selection:text-white antialiased">
+
+    <!-- Header / Navbar -->
+    <header class="sticky top-0 w-full z-50 bg-white/80 backdrop-blur-md border-b border-muted-silver/30 transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-6 h-20 flex justify-between items-center">
+            <div class="flex items-center gap-3">
+                <!-- Embedded Design System SVG Logo -->
+                <svg class="h-9 w-9" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path class="fill-deep-onyx" d="M30 20 H50 C70 20 85 35 85 50 C85 65 70 80 50 80 H30 V20 Z M40 30 V70 H50 C62 70 73 60 73 50 C73 40 62 30 50 30 H40 Z" />
+                    <path class="fill-urgent-red" d="M75 15 L78 22 L85 25 L78 28 L75 35 L72 28 L65 25 L72 22 Z" />
+                    <rect class="fill-urgent-red" x="30" y="20" width="4" height="60" />
+                </svg>
+                <div class="flex flex-col">
+                    <span class="font-display-lg text-2xl tracking-tighter leading-none text-deep-onyx">GLAM DEALS</span>
+                    <span class="text-[9px] font-label-caps tracking-[0.2em] text-secondary leading-none mt-1">DESIGN SYSTEM HUB</span>
+                </div>
+            </div>
+            <nav class="hidden md:flex items-center gap-8 font-label-caps text-xs tracking-wider">
+                <a href="#prototypes" class="text-deep-onyx hover:text-urgent-red transition-colors">VISTAS PROTOTIPO</a>
+                <a href="#tokens" class="text-deep-onyx hover:text-urgent-red transition-colors">DESIGN TOKENS</a>
+                <a href="#specs" class="text-deep-onyx hover:text-urgent-red transition-colors">GUÍAS DE ESTILO</a>
+            </nav>
+            <div class="flex items-center gap-4">
+                <a href="stitch_fashion_discount_design_system/feed_de_descuentos_editorial/code.html" class="bg-deep-onyx hover:bg-urgent-red text-white text-xs font-label-caps tracking-widest px-5 py-3 rounded-none transition-all uppercase">
+                    Ver Prototipo
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <main class="max-w-7xl mx-auto px-6 pb-32">
+        <!-- Hero Section -->
+        <section class="py-16 md:py-24 border-b border-muted-silver/30 animate-fade-up">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                <div class="lg:col-span-7 flex flex-col justify-center">
+                    <span class="font-label-caps text-xs text-urgent-red tracking-[0.2em] mb-4 uppercase">MINIMALIST EDITORIAL & HIGH-CONTRAST ACCENTS</span>
+                    <h1 class="font-display-lg text-5xl md:text-7xl tracking-tight leading-none text-deep-onyx mb-6">
+                        Stitch Fashion <br/>
+                        <span class="italic text-urgent-red">Discount Hub</span>
+                    </h1>
+                    <p class="font-body-lg text-lg text-secondary leading-relaxed max-w-xl mb-8">
+                        La fusión perfecta entre la sofisticación de una revista de modas de alta gama (Vogue) y la urgencia comercial de una plataforma de descuentos rápidos. Diseñado exclusivamente para el mercado de moda en Colombia.
+                    </p>
+                    <div class="flex flex-wrap gap-4">
+                        <a href="#prototypes" class="bg-urgent-red hover:bg-deep-onyx text-white text-xs font-label-caps tracking-wider px-8 py-4 rounded-none transition-all uppercase">
+                            Explorar Pantallas
+                        </a>
+                        <a href="#tokens" class="border border-deep-onyx hover:bg-deep-onyx hover:text-white text-deep-onyx text-xs font-label-caps tracking-wider px-8 py-4 rounded-none transition-all uppercase">
+                            Ver Design Tokens
+                        </a>
+                    </div>
+                </div>
+                <div class="lg:col-span-5 relative">
+                    <!-- Preview Stack / Visual representation of the app -->
+                    <div class="relative w-full aspect-[4/5] bg-white border border-muted-silver/60 p-4 shadow-2xl rotate-2 hover:rotate-0 transition-transform duration-500 group">
+                        <div class="absolute inset-0 bg-cover bg-center opacity-85" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCYnmtfgn7olX5czzOQ4BGAvKlABpSy_12rWmlS82jelFRQpvG1cCsfSFzVMWnAk33R4QOPy8wpOpXdNCGXNptIQ-gAgIor1yCU5B2Q7z011uyk1Wt3F0KWfrVJJYt7vsI1iqLPqmUxqPIgc0DZdcZGZMexnUYs4JAY4nnE_4ijik1DadlLla1gzr_hG_U8Znhnye3GsgFIuieWjHbf-yJJQ1dUm5nwpvewiSWV9_HTSF3RXc6k3qrGtXVL_PYzfFToaNjFSvG4zrmU');"></div>
+                        <div class="absolute inset-0 bg-gradient-to-t from-deep-onyx via-transparent to-transparent"></div>
+                        <div class="absolute bottom-6 left-6 right-6 text-white">
+                            <span class="font-label-caps text-[10px] tracking-widest text-urgent-red block mb-1">NUEVA EDICIÓN</span>
+                            <h2 class="font-headline-lg text-2xl italic leading-none mb-2">The Outlet Issue</h2>
+                            <div class="flex justify-between items-baseline">
+                                <span class="font-price-display text-lg text-urgent-red">50% OFF ZARA & H&M</span>
+                                <span class="font-label-sm text-[10px] text-muted-silver">VER DETALLES</span>
+                            </div>
+                        </div>
+                        <span class="absolute top-4 right-4 bg-urgent-red text-white text-xs font-label-caps px-3 py-1">-50%</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section: Prototypes -->
+        <section id="prototypes" class="py-16 md:py-24 border-b border-muted-silver/30 scroll-mt-20">
+            <div class="flex flex-col md:flex-row md:items-end justify-between mb-12">
+                <div class="max-w-xl">
+                    <span class="font-label-caps text-xs text-urgent-red tracking-[0.2em] mb-2 uppercase">Prototipos Interactivos</span>
+                    <h2 class="font-headline-lg text-4xl text-deep-onyx">Pantallas del Proyecto</h2>
+                    <p class="font-body-md text-secondary mt-3">
+                        Hemos dividido la experiencia en 4 pantallas clave adaptadas a dispositivos móviles y web para brindar una experiencia de compra premium y fluida.
+                    </p>
+                </div>
+                <div class="mt-4 md:mt-0 flex gap-2">
+                    <span class="text-xs font-label-caps text-secondary uppercase bg-muted-silver/20 px-3 py-1.5 rounded-full flex items-center gap-1.5">
+                        <span class="w-1.5 h-1.5 bg-success-green rounded-full"></span> 4 Pantallas Listas
+                    </span>
+                </div>
+            </div>
+
+            <!-- Grid of Cards -->
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                <!-- Card 1: Feed de Descuentos -->
+                <div class="group relative bg-white border border-muted-silver/40 flex flex-col justify-between p-6 transition-all duration-300 hover:shadow-xl hover:-translate-y-1">
+                    <div>
+                        <div class="w-12 h-12 bg-surface-container flex items-center justify-center text-primary mb-6 transition-transform group-hover:scale-110">
+                            <span class="material-symbols-outlined">style</span>
+                        </div>
+                        <span class="font-label-caps text-[10px] text-secondary tracking-widest uppercase block mb-1">MÓDULO HOME</span>
+                        <h3 class="font-headline-md text-xl text-deep-onyx mb-3">Feed de Descuentos</h3>
+                        <p class="font-body-md text-xs text-on-surface-variant leading-relaxed mb-6">
+                            Página principal con diseño tipo editorial de revista. Destaca ofertas del día, banners de marcas destacadas y scroll horizontal de categorías.
+                        </p>
+                    </div>
+                    <a href="stitch_fashion_discount_design_system/feed_de_descuentos_editorial/code.html" class="w-full text-center bg-deep-onyx hover:bg-urgent-red text-white text-xs font-label-caps tracking-wider py-3.5 transition-all uppercase block">
+                        Abrir Pantalla
+                    </a>
+                </div>
+
+                <!-- Card 2: Búsqueda y Filtros -->
+                <div class="group relative bg-white border border-muted-silver/40 flex flex-col justify-between p-6 transition-all duration-300 hover:shadow-xl hover:-translate-y-1">
+                    <div>
+                        <div class="w-12 h-12 bg-surface-container flex items-center justify-center text-primary mb-6 transition-transform group-hover:scale-110">
+                            <span class="material-symbols-outlined">search_insights</span>
+                        </div>
+                        <span class="font-label-caps text-[10px] text-secondary tracking-widest uppercase block mb-1">BÚSQUEDA AVANZADA</span>
+                        <h3 class="font-headline-md text-xl text-deep-onyx mb-3">Búsqueda & Filtros</h3>
+                        <p class="font-body-md text-xs text-on-surface-variant leading-relaxed mb-6">
+                            Buscador interactivo con chips rápidos de filtrado (Marca, Talla, Descuento) y un diseño Bento Grid para categorías de Mujer, Hombre y Accesorios.
+                        </p>
+                    </div>
+                    <a href="stitch_fashion_discount_design_system/b_squeda_y_filtros_editoriales/code.html" class="w-full text-center bg-deep-onyx hover:bg-urgent-red text-white text-xs font-label-caps tracking-wider py-3.5 transition-all uppercase block">
+                        Abrir Pantalla
+                    </a>
+                </div>
+
+                <!-- Card 3: Detalle de Producto -->
+                <div class="group relative bg-white border border-muted-silver/40 flex flex-col justify-between p-6 transition-all duration-300 hover:shadow-xl hover:-translate-y-1">
+                    <div>
+                        <div class="w-12 h-12 bg-surface-container flex items-center justify-center text-primary mb-6 transition-transform group-hover:scale-110">
+                            <span class="material-symbols-outlined">query_stats</span>
+                        </div>
+                        <span class="font-label-caps text-[10px] text-secondary tracking-widest uppercase block mb-1">MÓDULO PRODUCTO</span>
+                        <h3 class="font-headline-md text-xl text-deep-onyx mb-3">Detalle de Producto</h3>
+                        <p class="font-body-md text-xs text-on-surface-variant leading-relaxed mb-6">
+                            Ficha de prenda con galería de imágenes en proporción editorial (3:4), acordeones de composición y el gráfico interactivo de historial de precios.
+                        </p>
+                    </div>
+                    <a href="stitch_fashion_discount_design_system/detalle_de_producto_editorial/code.html" class="w-full text-center bg-deep-onyx hover:bg-urgent-red text-white text-xs font-label-caps tracking-wider py-3.5 transition-all uppercase block">
+                        Abrir Pantalla
+                    </a>
+                </div>
+
+                <!-- Card 4: Acceso Premium -->
+                <div class="group relative bg-white border border-muted-silver/40 flex flex-col justify-between p-6 transition-all duration-300 hover:shadow-xl hover:-translate-y-1">
+                    <div>
+                        <div class="w-12 h-12 bg-surface-container flex items-center justify-center text-primary mb-6 transition-transform group-hover:scale-110">
+                            <span class="material-symbols-outlined">workspace_premium</span>
+                        </div>
+                        <span class="font-label-caps text-[10px] text-secondary tracking-widest uppercase block mb-1">MONETIZACIÓN</span>
+                        <h3 class="font-headline-md text-xl text-deep-onyx mb-3">Acceso Elite Premium</h3>
+                        <p class="font-body-md text-xs text-on-surface-variant leading-relaxed mb-6">
+                            Landing de suscripción con selector de planes (Anual/Mensual), Bento Grid de beneficios exclusivos y llamadas a la acción pulidas.
+                        </p>
+                    </div>
+                    <a href="stitch_fashion_discount_design_system/acceso_elite_premium/code.html" class="w-full text-center bg-deep-onyx hover:bg-urgent-red text-white text-xs font-label-caps tracking-wider py-3.5 transition-all uppercase block">
+                        Abrir Pantalla
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section: Design Tokens Showcase -->
+        <section id="tokens" class="py-16 md:py-24 border-b border-muted-silver/30 scroll-mt-20">
+            <div class="max-w-xl mb-12">
+                <span class="font-label-caps text-xs text-urgent-red tracking-[0.2em] mb-2 uppercase">Design Tokens Visualizer</span>
+                <h2 class="font-headline-lg text-4xl text-deep-onyx">El Sistema de Diseño</h2>
+                <p class="font-body-md text-secondary mt-3">
+                    Establecemos tokens consistentes de color, tipografía y formas para mantener la cohesión visual del catálogo físico y digital.
+                </p>
+            </div>
+
+            <!-- Colors & Typography Grid -->
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12">
+                
+                <!-- Color Palette (5 cols) -->
+                <div class="lg:col-span-5 flex flex-col gap-6">
+                    <h3 class="font-headline-md text-2xl text-deep-onyx pb-4 border-b border-muted-silver/30 flex items-center gap-2">
+                        <span class="material-symbols-outlined text-urgent-red">palette</span> Paleta de Colores
+                    </h3>
+                    <p class="text-xs text-secondary leading-relaxed">
+                        Haz clic sobre cualquier color para copiar el código hexadecimal a tu portapapeles.
+                    </p>
+                    
+                    <div class="flex flex-col gap-3">
+                        <!-- Urgent Red -->
+                        <div class="flex items-center justify-between p-3 bg-white border border-muted-silver/30 hover:border-urgent-red cursor-pointer transition-colors group" onclick="copyColor('#E63946', 'Urgent Red')">
+                            <div class="flex items-center gap-3">
+                                <div class="w-10 h-10 bg-[#E63946] border border-black/10"></div>
+                                <div class="flex flex-col">
+                                    <span class="font-label-caps text-xs font-bold text-deep-onyx">Urgent Red</span>
+                                    <span class="text-[10px] text-secondary">Acción y Descuento</span>
+                                </div>
+                            </div>
+                            <span class="text-xs font-mono text-secondary group-hover:text-urgent-red transition-colors">#E63946</span>
+                        </div>
+
+                        <!-- Deep Onyx -->
+                        <div class="flex items-center justify-between p-3 bg-white border border-muted-silver/30 hover:border-urgent-red cursor-pointer transition-colors group" onclick="copyColor('#121212', 'Deep Onyx')">
+                            <div class="flex items-center gap-3">
+                                <div class="w-10 h-10 bg-[#121212] border border-black/10"></div>
+                                <div class="flex flex-col">
+                                    <span class="font-label-caps text-xs font-bold text-deep-onyx">Deep Onyx</span>
+                                    <span class="text-[10px] text-secondary">Tipografía Primaria</span>
+                                </div>
+                            </div>
+                            <span class="text-xs font-mono text-secondary group-hover:text-urgent-red transition-colors">#121212</span>
+                        </div>
+
+                        <!-- Muted Silver -->
+                        <div class="flex items-center justify-between p-3 bg-white border border-muted-silver/30 hover:border-urgent-red cursor-pointer transition-colors group" onclick="copyColor('#E5E5E5', 'Muted Silver')">
+                            <div class="flex items-center gap-3">
+                                <div class="w-10 h-10 bg-[#E5E5E5] border border-black/10"></div>
+                                <div class="flex flex-col">
+                                    <span class="font-label-caps text-xs font-bold text-deep-onyx">Muted Silver</span>
+                                    <span class="text-[10px] text-secondary">Bordes y Descuentos Tachados</span>
+                                </div>
+                            </div>
+                            <span class="text-xs font-mono text-secondary group-hover:text-urgent-red transition-colors">#E5E5E5</span>
+                        </div>
+
+                        <!-- Background -->
+                        <div class="flex items-center justify-between p-3 bg-white border border-muted-silver/30 hover:border-urgent-red cursor-pointer transition-colors group" onclick="copyColor('#fff8f7', 'Background / Surface')">
+                            <div class="flex items-center gap-3">
+                                <div class="w-10 h-10 bg-[#fff8f7] border border-black/10"></div>
+                                <div class="flex flex-col">
+                                    <span class="font-label-caps text-xs font-bold text-deep-onyx">Warm White / Surface</span>
+                                    <span class="text-[10px] text-secondary">Fondo y Textura</span>
+                                </div>
+                            </div>
+                            <span class="text-xs font-mono text-secondary group-hover:text-urgent-red transition-colors">#FFF8F7</span>
+                        </div>
+
+                        <!-- Success Green -->
+                        <div class="flex items-center justify-between p-3 bg-white border border-muted-silver/30 hover:border-urgent-red cursor-pointer transition-colors group" onclick="copyColor('#2D6A4F', 'Success Green')">
+                            <div class="flex items-center gap-3">
+                                <div class="w-10 h-10 bg-[#2D6A4F] border border-black/10"></div>
+                                <div class="flex flex-col">
+                                    <span class="font-label-caps text-xs font-bold text-deep-onyx">Success Green</span>
+                                    <span class="text-[10px] text-secondary">Ahorros e Indicadores</span>
+                                </div>
+                            </div>
+                            <span class="text-xs font-mono text-secondary group-hover:text-urgent-red transition-colors">#2D6A4F</span>
+                        </div>
+
+                        <!-- Sale Gold -->
+                        <div class="flex items-center justify-between p-3 bg-white border border-muted-silver/30 hover:border-urgent-red cursor-pointer transition-colors group" onclick="copyColor('#D4AF37', 'Sale Gold')">
+                            <div class="flex items-center gap-3">
+                                <div class="w-10 h-10 bg-[#D4AF37] border border-black/10"></div>
+                                <div class="flex flex-col">
+                                    <span class="font-label-caps text-xs font-bold text-deep-onyx">Sale Gold</span>
+                                    <span class="text-[10px] text-secondary">Detalles Premium y Alertas</span>
+                                </div>
+                            </div>
+                            <span class="text-xs font-mono text-secondary group-hover:text-urgent-red transition-colors">#D4AF37</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Typography Scale (7 cols) -->
+                <div class="lg:col-span-7 flex flex-col gap-6">
+                    <h3 class="font-headline-md text-2xl text-deep-onyx pb-4 border-b border-muted-silver/30 flex items-center gap-2">
+                        <span class="material-symbols-outlined text-urgent-red">text_fields</span> Escala Tipográfica
+                    </h3>
+                    <p class="text-xs text-secondary leading-relaxed">
+                        El sistema tipográfico de voz dual: **Bodoni Moda** (Voz Editorial Serif) para títulos prestigiosos y **Hanken Grotesk** (Voz Funcional Sans) para legibilidad en datos, precios y botones.
+                    </p>
+
+                    <div class="flex flex-col gap-6 bg-white border border-muted-silver/30 p-6 rounded-none">
+                        <!-- Display LG -->
+                        <div class="border-b border-muted-silver/20 pb-4">
+                            <div class="flex justify-between items-baseline text-[10px] font-label-caps text-secondary mb-2">
+                                <span>DISPLAY LG (BODONI MODA)</span>
+                                <span>48px / Line-Height: 56px / Bold / Serif</span>
+                            </div>
+                            <p class="font-display-lg text-4xl md:text-5xl tracking-tight leading-none text-deep-onyx italic">The Outlet Issue</p>
+                        </div>
+
+                        <!-- Headline LG -->
+                        <div class="border-b border-muted-silver/20 pb-4">
+                            <div class="flex justify-between items-baseline text-[10px] font-label-caps text-secondary mb-2">
+                                <span>HEADLINE LG (BODONI MODA)</span>
+                                <span>32px / Line-Height: 40px / SemiBold / Serif</span>
+                            </div>
+                            <p class="font-headline-lg text-3xl text-deep-onyx">Eleva tu Estilo</p>
+                        </div>
+
+                        <!-- Price Display -->
+                        <div class="border-b border-muted-silver/20 pb-4">
+                            <div class="flex justify-between items-baseline text-[10px] font-label-caps text-secondary mb-2">
+                                <span>PRICE DISPLAY (HANKEN GROTESK)</span>
+                                <span>20px / Line-Height: 24px / Bold / Sans-Serif</span>
+                            </div>
+                            <p class="font-price-display text-xl text-urgent-red">$129.900 <span class="text-xs text-secondary line-through font-normal font-body-md ml-2">$236.180</span></p>
+                        </div>
+
+                        <!-- Label Caps -->
+                        <div>
+                            <div class="flex justify-between items-baseline text-[10px] font-label-caps text-secondary mb-2">
+                                <span>LABEL CAPS (HANKEN GROTESK)</span>
+                                <span>12px / Line-Height: 16px / Letter-Spacing: 0.1em / Bold / Sans-Serif</span>
+                            </div>
+                            <p class="font-label-caps text-xs text-deep-onyx tracking-widest uppercase">NUEVA COLECCIÓN • ZARA</p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Section: Style Guidelines & Shape language -->
+        <section id="specs" class="py-16 md:py-24 scroll-mt-20">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-12">
+                <!-- Brand Manifesto -->
+                <div class="flex flex-col gap-6">
+                    <span class="font-label-caps text-xs text-urgent-red tracking-[0.2em] uppercase">Brand & Style Philosophy</span>
+                    <h3 class="font-headline-lg text-3xl text-deep-onyx">La Filosofía del Diseño</h3>
+                    <p class="font-body-lg text-secondary leading-relaxed">
+                        Nuestro diseño evita los esquemas de descuento estridentes y llenos de banners invasivos ("bargain bin"). Creemos que presentar las ofertas de forma limpia, elegante y espaciosa comunica valor, exclusividad y genera confianza en el usuario final.
+                    </p>
+                    <div class="bg-surface-container-low p-6 border-l-4 border-urgent-red">
+                        <p class="font-headline-md text-lg italic text-on-surface">
+                            "Un descuento del 70% debe sentirse como una invitación privada y exclusiva de alta moda, no como una liquidación masiva en el sótano."
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Shape language & UI Elements -->
+                <div class="flex flex-col gap-6">
+                    <span class="font-label-caps text-xs text-urgent-red tracking-[0.2em] uppercase">UI Architecture</span>
+                    <h3 class="font-headline-lg text-3xl text-deep-onyx">Estructuras y Bordes</h3>
+                    <p class="font-body-md text-secondary leading-relaxed">
+                        Adoptamos esquinas suaves pero estructurales (<strong>0.25rem / 4px</strong>) en lugar de botones excesivamente redondeados para mantener una estética arquitectónica y editorial que refleje la diagramación de las revistas impresas.
+                    </p>
+                    
+                    <!-- Specimen Sandbox -->
+                    <div class="bg-white border border-muted-silver/30 p-6 flex flex-col gap-6">
+                        <div class="flex flex-wrap gap-4 items-center">
+                            <!-- Primary button -->
+                            <button class="bg-urgent-red hover:bg-deep-onyx text-white text-xs font-label-caps tracking-widest px-6 py-3 rounded-sm transition-all uppercase">
+                                Comprar Ahora (4px radius)
+                            </button>
+                            <!-- Secondary button -->
+                            <button class="border border-deep-onyx hover:bg-deep-onyx hover:text-white text-deep-onyx text-xs font-label-caps tracking-widest px-6 py-3 rounded-sm transition-all uppercase">
+                                Ver Catálogo
+                            </button>
+                        </div>
+                        <div class="flex gap-4">
+                            <!-- Discount Badge -->
+                            <span class="bg-urgent-red text-white text-[10px] font-label-caps px-2.5 py-1 rounded-sm uppercase tracking-wider">
+                                -60% OFF
+                            </span>
+                            <!-- Premium Chip -->
+                            <span class="bg-deep-onyx text-sale-gold text-[10px] font-label-caps px-2.5 py-1 rounded-sm uppercase tracking-wider flex items-center gap-1">
+                                <span class="material-symbols-outlined text-[10px] fill-current" style="font-variation-settings: 'FILL' 1;">star</span> Elite Access
+                            </span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Toast Notification for Copy feedback -->
+    <div id="toast" class="fixed bottom-6 right-6 bg-deep-onyx text-white px-6 py-3.5 rounded-none shadow-2xl opacity-0 translate-y-4 pointer-events-none transition-all duration-300 z-[999] flex items-center gap-3">
+        <span class="material-symbols-outlined text-success-green" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+        <span id="toast-message" class="text-xs font-label-caps tracking-wider uppercase">Copiado al portapapeles</span>
+    </div>
+
+    <!-- Footer -->
+    <footer class="bg-deep-onyx text-white py-12 border-t border-white/10">
+        <div class="max-w-7xl mx-auto px-6 flex flex-col md:flex-row justify-between items-center gap-6">
+            <div class="flex items-center gap-3">
+                <svg class="h-8 w-8" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path class="fill-white" d="M30 20 H50 C70 20 85 35 85 50 C85 65 70 80 50 80 H30 V20 Z M40 30 V70 H50 C62 70 73 60 73 50 C73 40 62 30 50 30 H40 Z" />
+                    <path class="fill-urgent-red" d="M75 15 L78 22 L85 25 L78 28 L75 35 L72 28 L65 25 L72 22 Z" />
+                    <rect class="fill-urgent-red" x="30" y="20" width="4" height="60" />
+                </svg>
+                <span class="font-display-lg text-lg tracking-tighter">GLAM DEALS</span>
+            </div>
+            <p class="text-[10px] font-label-caps tracking-wider text-muted-silver/60">
+                &copy; 2026 Stitch Fashion Colombia. Todos los derechos reservados.
+            </p>
+        </div>
+    </footer>
+
+    <!-- Copy to Clipboard Logic -->
+    <script>
+        function copyColor(hex, name) {
+            navigator.clipboard.writeText(hex).then(() => {
+                const toast = document.getElementById('toast');
+                const toastMsg = document.getElementById('toast-message');
+                
+                toastMsg.innerText = `Copiado: ${name} (${hex})`;
+                
+                // Show toast
+                toast.classList.remove('opacity-0', 'translate-y-4', 'pointer-events-none');
+                toast.classList.add('opacity-100', 'translate-y-0');
+                
+                // Hide after 2.5s
+                setTimeout(() => {
+                    toast.classList.remove('opacity-100', 'translate-y-0');
+                    toast.classList.add('opacity-0', 'translate-y-4', 'pointer-events-none');
+                }, 2500);
+            }).catch(err => {
+                console.error('Error al copiar el color: ', err);
+            });
+        }
+
+        // Header shadow micro-interaction on scroll
+        window.addEventListener('scroll', () => {
+            const header = document.querySelector('header');
+            if (window.scrollY > 20) {
+                header.classList.add('shadow-md', 'bg-white/95');
+                header.classList.remove('bg-white/80');
+            } else {
+                header.classList.remove('shadow-md', 'bg-white/95');
+                header.classList.add('bg-white/80');
+            }
+        });
+    </script>
+</body>
+</html>

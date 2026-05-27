@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+
+<html class="light" lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>GLAM DEALS | Moda &amp; Descuentos</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,wght@0,400..900;1,400..900&amp;family=Hanken+Grotesk:ital,wght@0,100..900;1,100..900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "muted-silver": "#E5E5E5",
+                      "secondary": "#5f5e5e",
+                      "on-surface-variant": "#5b403f",
+                      "sale-gold": "#D4AF37",
+                      "tertiary": "#5a5c5d",
+                      "on-primary-fixed-variant": "#92001c",
+                      "on-secondary-fixed": "#1c1b1b",
+                      "success-green": "#2D6A4F",
+                      "surface-variant": "#f9dcda",
+                      "inverse-primary": "#ffb3b1",
+                      "on-secondary-container": "#636262",
+                      "inverse-surface": "#3e2c2b",
+                      "outline": "#8f6f6e",
+                      "surface": "#fff8f7",
+                      "on-secondary": "#ffffff",
+                      "surface-container-high": "#ffe1e0",
+                      "on-tertiary": "#ffffff",
+                      "error-container": "#ffdad6",
+                      "on-secondary-fixed-variant": "#474746",
+                      "on-primary-container": "#fffbff",
+                      "primary-fixed-dim": "#ffb3b1",
+                      "on-tertiary-container": "#fcfdfe",
+                      "surface-container-low": "#fff0ef",
+                      "on-primary-fixed": "#410007",
+                      "error": "#ba1a1a",
+                      "surface-dim": "#f1d3d2",
+                      "secondary-fixed-dim": "#c8c6c5",
+                      "urgent-red": "#E63946",
+                      "on-tertiary-fixed-variant": "#454748",
+                      "background": "#fff8f7",
+                      "surface-bright": "#fff8f7",
+                      "secondary-container": "#e2dfde",
+                      "surface-container": "#ffe9e8",
+                      "surface-tint": "#bb152c",
+                      "on-background": "#271717",
+                      "primary": "#b7102a",
+                      "surface-container-lowest": "#ffffff",
+                      "surface-container-highest": "#f9dcda",
+                      "deep-onyx": "#121212",
+                      "on-primary": "#ffffff",
+                      "on-error": "#ffffff",
+                      "on-error-container": "#93000a",
+                      "inverse-on-surface": "#ffedeb",
+                      "on-tertiary-fixed": "#191c1d",
+                      "outline-variant": "#e4bebc",
+                      "tertiary-fixed-dim": "#c5c7c8",
+                      "tertiary-container": "#737576",
+                      "tertiary-fixed": "#e1e3e4",
+                      "primary-fixed": "#ffdad8",
+                      "on-surface": "#271717",
+                      "secondary-fixed": "#e5e2e1",
+                      "primary-container": "#db313f"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.125rem",
+                      "lg": "0.25rem",
+                      "xl": "0.5rem",
+                      "full": "0.75rem"
+              },
+              "spacing": {
+                      "section-gap": "48px",
+                      "stack-md": "16px",
+                      "stack-sm": "8px",
+                      "gutter-grid": "12px",
+                      "stack-lg": "32px",
+                      "container-margin": "20px"
+              },
+              "fontFamily": {
+                      "headline-lg-mobile": ["Bodoni Moda"],
+                      "label-sm": ["Hanken Grotesk"],
+                      "headline-lg": ["Bodoni Moda"],
+                      "body-lg": ["Hanken Grotesk"],
+                      "label-caps": ["Hanken Grotesk"],
+                      "body-md": ["Hanken Grotesk"],
+                      "display-lg": ["Bodoni Moda"],
+                      "headline-md": ["Bodoni Moda"],
+                      "price-display": ["Hanken Grotesk"]
+              },
+              "fontSize": {
+                      "headline-lg-mobile": ["28px", {"lineHeight": "34px", "fontWeight": "600"}],
+                      "label-sm": ["11px", {"lineHeight": "14px", "fontWeight": "500"}],
+                      "headline-lg": ["32px", {"lineHeight": "40px", "fontWeight": "600"}],
+                      "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                      "label-caps": ["12px", {"lineHeight": "16px", "letterSpacing": "0.1em", "fontWeight": "700"}],
+                      "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                      "display-lg": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                      "headline-md": ["24px", {"lineHeight": "32px", "fontWeight": "500"}],
+                      "price-display": ["20px", {"lineHeight": "24px", "letterSpacing": "0.02em", "fontWeight": "700"}]
+              }
+            },
+          },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+        .hide-scrollbar::-webkit-scrollbar { display: none; }
+        .hide-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+        
+        .hero-gradient {
+            background: linear-gradient(180deg, rgba(255,248,247,0) 0%, rgba(255,248,247,0.8) 70%, rgba(255,248,247,1) 100%);
+        }
+    </style>
+</head>
+<body class="bg-background text-on-surface font-body-md selection:bg-urgent-red selection:text-white">
+<!-- TopAppBar -->
+<header class="sticky top-0 w-full z-50 bg-surface border-b border-muted-silver flex justify-between items-center px-container-margin h-16 w-full max-w-screen-xl mx-auto">
+<div class="flex items-center gap-stack-md">
+<a href="../../index.html" class="flex items-center justify-center text-primary hover:text-urgent-red transition-colors" title="Ver Hub de Diseño">
+<span class="material-symbols-outlined">grid_view</span>
+</a>
+<a class="flex items-center gap-2 hover:opacity-95 transition-opacity" href="code.html">
+<img alt="Logo" class="h-8 w-auto" src="https://lh3.googleusercontent.com/aida/ADBb0uirKkfGUPYsKMj5MyOt_pWJa1-6OLlmLDzfQQZsuHwU3RMspS6BZha56i4WTexNUmUs2_s6ulk2z4hntdxTIVMYQ41NFeFiwft-5jN1IjK7gJKU-JqTESg4tw1LkqIrhDp2nDAh5Dq7i3-y5pVE4MGVQ0lGK9jPbNlpdzTxuGP2AfytXhlH45250TOKEMnk9af3w0mFD7lmhFDivRsio1NQ8BiLWWvRy0ULeZLcXicdkAIgscqnBegawWeX"/>
+<span class="font-display-lg text-display-lg tracking-tighter text-primary">GLAM DEALS</span>
+</a>
+</div>
+<div class="flex items-center gap-stack-md">
+<a href="../b_squeda_y_filtros_editoriales/code.html" class="flex items-center justify-center hover:opacity-80 transition-opacity"><span class="material-symbols-outlined text-primary cursor-pointer">search</span></a>
+<a href="../acceso_elite_premium/code.html" class="flex items-center justify-center hover:opacity-80 transition-opacity"><span class="material-symbols-outlined text-primary cursor-pointer">shopping_bag</span></a>
+</div>
+</header>
+<main class="max-w-screen-xl mx-auto pb-24">
+<!-- Hero Section: Featured Offer -->
+<section class="relative w-full h-[85vh] overflow-hidden mb-section-gap">
+<div class="absolute inset-0 bg-cover bg-center" data-alt="A high-fashion editorial photograph of a professional model wearing a sophisticated Zara and H&amp;M outfit ensemble. She is posing elegantly in a bright, minimalist studio with high-contrast lighting that emphasizes the fine textures of the fabric. The overall mood is luxurious and exclusive, reflecting a high-end Vogue magazine aesthetic with a bright, clean color palette of whites and deep blacks." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCYnmtfgn7olX5czzOQ4BGAvKlABpSy_12rWmlS82jelFRQpvG1cCsfSFzVMWnAk33R4QOPy8wpOpXdNCGXNptIQ-gAgIor1yCU5B2Q7z011uyk1Wt3F0KWfrVJJYt7vsI1iqLPqmUxqPIgc0DZdcZGZMexnUYs4JAY4nnE_4ijik1DadlLla1gzr_hG_U8Znhnye3GsgFIuieWjHbf-yJJQ1dUm5nwpvewiSWV9_HTSF3RXc6k3qrGtXVL_PYzfFToaNjFSvG4zrmU');">
+<div class="absolute inset-0 hero-gradient"></div>
+</div>
+<div class="absolute bottom-12 left-container-margin right-container-margin text-center md:text-left">
+<p class="font-label-caps text-label-caps text-primary mb-2">EDICIÓN LIMITADA</p>
+<h1 class="font-display-lg text-display-lg md:text-[80px] leading-none mb-4 italic">The Outlet Issue</h1>
+<div class="flex flex-col md:flex-row items-center md:items-baseline gap-4">
+<span class="font-display-lg text-display-lg text-urgent-red border-y border-urgent-red py-2">50% OFF</span>
+<p class="font-body-lg text-body-lg max-w-md">Descubre la selección curada de Zara &amp; H&amp;M con descuentos exclusivos para Colombia.</p>
+</div>
+<a href="../detalle_de_producto_editorial/code.html" class="inline-block mt-8 bg-urgent-red text-white font-label-caps text-label-caps px-10 py-4 rounded-none hover:opacity-90 transition-opacity uppercase">Comprar ahora</a>
+</div>
+</section>
+<!-- Horizontal Scroll Categories -->
+<section class="mb-section-gap px-container-margin overflow-hidden">
+<div class="flex items-baseline justify-between mb-stack-lg border-b border-muted-silver pb-4">
+<h2 class="font-headline-md text-headline-md italic">Marcas Destacadas</h2>
+<a class="font-label-caps text-label-caps text-secondary underline decoration-muted-silver underline-offset-4" href="#">Ver todas</a>
+</div>
+<div class="flex gap-stack-md overflow-x-auto hide-scrollbar pb-2">
+<button class="flex-shrink-0 px-6 py-2 border border-on-surface font-label-caps text-label-caps bg-on-surface text-surface">Novedades</button>
+<button class="flex-shrink-0 px-6 py-2 border border-muted-silver font-label-caps text-label-caps hover:border-on-surface transition-colors">Zara</button>
+<button class="flex-shrink-0 px-6 py-2 border border-muted-silver font-label-caps text-label-caps hover:border-on-surface transition-colors">H&amp;M</button>
+<button class="flex-shrink-0 px-6 py-2 border border-muted-silver font-label-caps text-label-caps hover:border-on-surface transition-colors">Falabella</button>
+<button class="flex-shrink-0 px-6 py-2 border border-muted-silver font-label-caps text-label-caps hover:border-on-surface transition-colors">Koaj</button>
+<button class="flex-shrink-0 px-6 py-2 border border-muted-silver font-label-caps text-label-caps hover:border-on-surface transition-colors">Studio F</button>
+<button class="flex-shrink-0 px-6 py-2 border border-muted-silver font-label-caps text-label-caps hover:border-on-surface transition-colors">Arturo Calle</button>
+</div>
+</section>
+<!-- Hot Deal Banner -->
+<section class="px-container-margin mb-section-gap">
+<div class="bg-urgent-red text-white p-10 flex flex-col md:flex-row items-center justify-between gap-stack-lg">
+<div class="text-center md:text-left">
+<h3 class="font-headline-lg text-headline-lg mb-2">Alertas de Precio</h3>
+<p class="font-body-md text-body-md opacity-90 max-w-lg">Activa tus notificaciones y sé la primera en enterarte cuando tus prendas favoritas de Studio F o Mango bajen de precio.</p>
+</div>
+<a href="../acceso_elite_premium/code.html" class="inline-block text-center bg-surface text-urgent-red font-label-caps text-label-caps px-8 py-4 uppercase font-bold hover:scale-105 transition-transform">Activar Alertas</a>
+</div>
+</section>
+<!-- Product Grid -->
+<section class="px-container-margin">
+<div class="flex items-baseline justify-between mb-stack-lg">
+<h2 class="font-headline-md text-headline-md italic">Ofertas del Día</h2>
+<span class="font-label-sm text-label-sm uppercase text-secondary">Bogotá, Colombia</span>
+</div>
+<div class="grid grid-cols-2 lg:grid-cols-4 gap-x-gutter-grid gap-y-section-gap">
+<!-- Product Card 1 -->
+<a href="../detalle_de_producto_editorial/code.html" class="group cursor-pointer block">
+<div class="relative aspect-[3/4] mb-stack-md overflow-hidden bg-muted-silver">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="A minimalist fashion portrait of a woman in a vibrant yellow designer dress, set against a stark white architectural background. The lighting is bright and clear, emphasizing the clean lines and premium fabric of the garment. The image is styled like a high-end luxury fashion campaign for a brand like Studio F, featuring high-contrast and a modern editorial feel." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBv5vd1QkM47HDiqgh-xwBEl4_HtK-A-8LgyBDbdO7z78TF4HOtzSi6vLHFjX_Xlzd7CJZWku4_ePcZvesGn66pcBvv9Ml0ca9YoJ-YfJ9P5ZcOcTRau3j2VDy9Ay_xMJ-g4Aesjpa86Vp_IcnM80NN8ODCnPRu9G50xJ0sLF0x3iAecb8Uoud2aXzzFUciWA9GVZLUuBdGWVCgWBQP1pviPG9cctlevS-ACgg-HKbeW_dj9rXhzyNt28wk-R4pYr7ouHqcB3AE5neC"/>
+<span class="absolute top-2 right-2 bg-urgent-red text-white font-label-caps text-[10px] px-2 py-1">-45%</span>
+<button class="absolute bottom-4 right-4 bg-white/90 p-2 rounded-full shadow-lg opacity-0 group-hover:opacity-100 transition-opacity">
+<span class="material-symbols-outlined text-urgent-red" style="font-variation-settings: 'FILL' 1;">favorite</span>
+</button>
+</div>
+<p class="font-label-caps text-label-caps text-secondary mb-1">STUDIO F</p>
+<h4 class="font-body-md text-body-md line-clamp-1 mb-2">Vestido Midi Plisado</h4>
+<div class="flex items-baseline gap-2">
+<span class="font-price-display text-price-display text-on-surface">$129.900</span>
+<span class="font-label-sm text-label-sm text-secondary line-through">$236.180</span>
+</div>
+</a>
+<!-- Product Card 2 -->
+<a href="../detalle_de_producto_editorial/code.html" class="group cursor-pointer block">
+<div class="relative aspect-[3/4] mb-stack-md overflow-hidden bg-muted-silver">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="A sophisticated editorial shot of a male model in a tailored charcoal overcoat and minimalist knitwear, walking through a modern urban setting. The lighting is soft yet directional, highlighting the premium textures of the wool. The visual style is monochromatic and clean, evoking the aesthetic of a high-end Zara boutique campaign." src="https://lh3.googleusercontent.com/aida-public/AB6AXuB0kdqJvWhxM10dQGxpmGxRK-aWH-xwfxOgbNRJZ6P6oBXckv5uiNLr9lzPi4mDeruGvWj47wNcaC8krzL5lNQiwFuRM98VBNBhlQtRbXLRb9ZIKofgZ_hNOOP4N9UtNRlF5cLBGA2kPNctWVMgUJn5qawEyQdPJCbkKx2eumZJv_FraEmtlJKQt1NqV_jf_etQw8Frk2vf8kFu5AzTsOFm_3Oj6U2ViSTg5Io00oRqy8OG7aFZi55UmiyMELp-hPng6OcxZC1t19DH"/>
+<span class="absolute top-2 right-2 bg-urgent-red text-white font-label-caps text-[10px] px-2 py-1">-60%</span>
+<button class="absolute bottom-4 right-4 bg-white/90 p-2 rounded-full shadow-lg opacity-0 group-hover:opacity-100 transition-opacity">
+<span class="material-symbols-outlined text-secondary">favorite</span>
+</button>
+</div>
+<p class="font-label-caps text-label-caps text-secondary mb-1">ZARA</p>
+<h4 class="font-body-md text-body-md line-clamp-1 mb-2">Abrigo Estructura Wool</h4>
+<div class="flex items-baseline gap-2">
+<span class="font-price-display text-price-display text-on-surface">$249.900</span>
+<span class="font-label-sm text-label-sm text-secondary line-through">$624.750</span>
+</div>
+</a>
+<!-- Product Card 3 -->
+<a href="../detalle_de_producto_editorial/code.html" class="group cursor-pointer block">
+<div class="relative aspect-[3/4] mb-stack-md overflow-hidden bg-muted-silver">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="A lifestyle fashion photograph featuring a high-quality leather handbag from a designer brand like Falabella. The setting is a minimalist, brightly lit room with soft shadows. The focus is on the intricate stitching and premium material of the accessory. The color palette is dominated by muted silvers, soft beiges, and a high-key light mode aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAOlL8BB2D2RYOb8YDNasQAh3o6PO2_gmEJ3h7o0PPLpqHDCgDW2sGumjstC7wHcEZCW_WBRGzy4NjAGgyJKQOs-U88DI4BwCLGeKzV63K6CS3xuIioqzOSKjrknzIA7_Ol2u9CpXctp-KZfE-JztGA5YGn8IDX9Y4jGFzuruA_fQ395bg9giSs8ceMIS2PzWLPMxvTSAjLhgM51w9dULsjclnsphvR7g_owTY7yXiZlUZ1ZjDIIpK41N0aybybSlHJkTUX6EkksQqM"/>
+<span class="absolute top-2 right-2 bg-urgent-red text-white font-label-caps text-[10px] px-2 py-1">-30%</span>
+<button class="absolute bottom-4 right-4 bg-white/90 p-2 rounded-full shadow-lg opacity-0 group-hover:opacity-100 transition-opacity">
+<span class="material-symbols-outlined text-secondary">favorite</span>
+</button>
+</div>
+<p class="font-label-caps text-label-caps text-secondary mb-1">FALABELLA</p>
+<h4 class="font-body-md text-body-md line-clamp-1 mb-2">Bolso Cuero Minimalista</h4>
+<div class="flex items-baseline gap-2">
+<span class="font-price-display text-price-display text-on-surface">$89.900</span>
+<span class="font-label-sm text-label-sm text-secondary line-through">$128.430</span>
+</div>
+</a>
+<!-- Product Card 4 -->
+<a href="../detalle_de_producto_editorial/code.html" class="group cursor-pointer block">
+<div class="relative aspect-[3/4] mb-stack-md overflow-hidden bg-muted-silver">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="An artistic high-fashion still life of luxury silk items and accessories arranged on a clean white surface. The lighting is diffused and professional, creating a soft, premium feel. The overall aesthetic is minimalist editorial, focusing on high-end textures and a sophisticated brand identity consistent with H&amp;M's premium collections." src="https://lh3.googleusercontent.com/aida-public/AB6AXuA6QcLECT9fryu2_93PL_Uqx0Q0-9NKRfeFPGy65QAQz3-zPGf_LB6tJiPncPlUa5cvWpMTcutL84bRxZOcKY8vT54aJvz_QWJsK6KOe43Ab_KcKWteQ9EhUXWRSkv0xsOpJ5gTg19zfgtOshcnRwNqgm4rBMEKkjb_iVdLr1yQfimftW8LlB1QljNT2j4wOqAZ3OJCuOpOAWkJNuRjJdDrB1ANCp_yxam47LogqcDySBbGVGz2AcjzESlu2pbsL4qA-7iw0r63I8Kn"/>
+<span class="absolute top-2 right-2 bg-urgent-red text-white font-label-caps text-[10px] px-2 py-1">-70%</span>
+<button class="absolute bottom-4 right-4 bg-white/90 p-2 rounded-full shadow-lg opacity-0 group-hover:opacity-100 transition-opacity">
+<span class="material-symbols-outlined text-secondary">favorite</span>
+</button>
+</div>
+<p class="font-label-caps text-label-caps text-secondary mb-1">H&amp;M</p>
+<h4 class="font-body-md text-body-md line-clamp-1 mb-2">Top Seda Premium</h4>
+<div class="flex items-baseline gap-2">
+<span class="font-price-display text-price-display text-on-surface">$45.000</span>
+<span class="font-label-sm text-label-sm text-secondary line-through">$150.000</span>
+</div>
+</a>
+</div>
+</section>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 left-0 w-full flex justify-around items-center py-stack-sm bg-surface border-t border-muted-silver pb-safe z-50">
+<a href="code.html" class="flex flex-col items-center justify-center text-primary font-bold transition-transform duration-200 translate-y-[-2px]">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">home</span>
+<span class="font-label-sm text-[10px] uppercase mt-1">Home</span>
+</a>
+<a href="../b_squeda_y_filtros_editoriales/code.html" class="flex flex-col items-center justify-center text-secondary hover:text-primary transition-colors">
+<span class="material-symbols-outlined">search</span>
+<span class="font-label-sm text-[10px] uppercase mt-1">Search</span>
+</a>
+<a href="#" class="flex flex-col items-center justify-center text-secondary hover:text-primary transition-colors">
+<span class="material-symbols-outlined">favorite</span>
+<span class="font-label-sm text-[10px] uppercase mt-1">Favorites</span>
+</a>
+<a href="../acceso_elite_premium/code.html" class="flex flex-col items-center justify-center text-secondary hover:text-primary transition-colors">
+<span class="material-symbols-outlined">person</span>
+<span class="font-label-sm text-[10px] uppercase mt-1">Profile</span>
+</a>
+</nav>
+<script>
+        // Micro-interactions for the product cards
+        document.querySelectorAll('.group').forEach(card => {
+            card.addEventListener('mousedown', () => {
+                card.style.transform = 'scale(0.98)';
+            });
+            card.addEventListener('mouseup', () => {
+                card.style.transform = 'scale(1)';
+            });
+        });
+
+        // Simple scroll reveal for the header shadow
+        window.addEventListener('scroll', () => {
+            const header = document.querySelector('header');
+            if (window.scrollY > 20) {
+                header.classList.add('shadow-sm');
+            } else {
+                header.classList.remove('shadow-sm');
+            }
+        });
+    </script>
+</body></html>

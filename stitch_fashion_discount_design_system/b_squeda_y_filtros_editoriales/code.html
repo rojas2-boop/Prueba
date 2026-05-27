@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+
+<html lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,wght@0,400..900;1,400..900&amp;family=Hanken+Grotesk:ital,wght@0,100..900;1,100..900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-surface-variant": "#5b403f",
+                    "on-error": "#ffffff",
+                    "tertiary-container": "#737576",
+                    "inverse-primary": "#ffb3b1",
+                    "on-primary-container": "#fffbff",
+                    "surface-container": "#ffe9e8",
+                    "primary-fixed": "#ffdad8",
+                    "error-container": "#ffdad6",
+                    "on-tertiary-fixed-variant": "#454748",
+                    "on-tertiary-fixed": "#191c1d",
+                    "on-surface": "#271717",
+                    "on-primary": "#ffffff",
+                    "secondary-fixed-dim": "#c8c6c5",
+                    "outline": "#8f6f6e",
+                    "on-primary-fixed-variant": "#92001c",
+                    "muted-silver": "#E5E5E5",
+                    "secondary-container": "#e2dfde",
+                    "success-green": "#2D6A4F",
+                    "on-error-container": "#93000a",
+                    "tertiary-fixed-dim": "#c5c7c8",
+                    "primary-fixed-dim": "#ffb3b1",
+                    "error": "#ba1a1a",
+                    "outline-variant": "#e4bebc",
+                    "on-primary-fixed": "#410007",
+                    "inverse-surface": "#3e2c2b",
+                    "inverse-on-surface": "#ffedeb",
+                    "on-secondary-fixed": "#1c1b1b",
+                    "surface-variant": "#f9dcda",
+                    "surface-container-lowest": "#ffffff",
+                    "primary": "#b7102a",
+                    "surface-tint": "#bb152c",
+                    "on-secondary": "#ffffff",
+                    "on-tertiary": "#ffffff",
+                    "on-background": "#271717",
+                    "surface-container-high": "#ffe1e0",
+                    "secondary-fixed": "#e5e2e1",
+                    "sale-gold": "#D4AF37",
+                    "deep-onyx": "#121212",
+                    "surface-container-highest": "#f9dcda",
+                    "secondary": "#5f5e5e",
+                    "surface-bright": "#fff8f7",
+                    "on-tertiary-container": "#fcfdfe",
+                    "background": "#fff8f7",
+                    "on-secondary-container": "#636262",
+                    "urgent-red": "#E63946",
+                    "primary-container": "#db313f",
+                    "surface-container-low": "#fff0ef",
+                    "surface-dim": "#f1d3d2",
+                    "tertiary-fixed": "#e1e3e4",
+                    "tertiary": "#5a5c5d",
+                    "surface": "#fff8f7",
+                    "on-secondary-fixed-variant": "#474746"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "spacing": {
+                    "stack-sm": "8px",
+                    "section-gap": "48px",
+                    "stack-md": "16px",
+                    "stack-lg": "32px",
+                    "gutter-grid": "12px",
+                    "container-margin": "20px"
+            },
+            "fontFamily": {
+                    "label-sm": ["Hanken Grotesk"],
+                    "display-lg": ["Bodoni Moda"],
+                    "body-lg": ["Hanken Grotesk"],
+                    "headline-md": ["Bodoni Moda"],
+                    "headline-lg-mobile": ["Bodoni Moda"],
+                    "headline-lg": ["Bodoni Moda"],
+                    "price-display": ["Hanken Grotesk"],
+                    "body-md": ["Hanken Grotesk"],
+                    "label-caps": ["Hanken Grotesk"]
+            },
+            "fontSize": {
+                    "label-sm": ["11px", {"lineHeight": "14px", "fontWeight": "500"}],
+                    "display-lg": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                    "headline-md": ["24px", {"lineHeight": "32px", "fontWeight": "500"}],
+                    "headline-lg-mobile": ["28px", {"lineHeight": "34px", "fontWeight": "600"}],
+                    "headline-lg": ["32px", {"lineHeight": "40px", "fontWeight": "600"}],
+                    "price-display": ["20px", {"lineHeight": "24px", "letterSpacing": "0.02em", "fontWeight": "700"}],
+                    "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                    "label-caps": ["12px", {"lineHeight": "16px", "letterSpacing": "0.1em", "fontWeight": "700"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .hide-scrollbar::-webkit-scrollbar { display: none; }
+        .hide-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+        .active-filter {
+            background-color: #E63946 !important;
+            color: white !important;
+            border-color: #E63946 !important;
+        }
+    </style>
+</head>
+<body class="bg-surface font-body-md text-on-surface selection:bg-urgent-red/20">
+<!-- TopAppBar -->
+<header class="sticky top-0 w-full z-50 bg-surface border-b border-muted-silver h-16 flex justify-between items-center px-container-margin max-w-screen-xl mx-auto">
+<div class="flex items-center gap-stack-md">
+<a href="../../index.html" class="flex items-center justify-center text-primary hover:text-urgent-red transition-colors" title="Ver Hub de Diseño">
+<span class="material-symbols-outlined" data-icon="grid_view">grid_view</span>
+</a>
+<a href="../feed_de_descuentos_editorial/code.html" class="flex items-center hover:opacity-95 transition-opacity">
+<img alt="GLAM DEALS Logo" class="h-8 object-contain" src="https://lh3.googleusercontent.com/aida/ADBb0uirKkfGUPYsKMj5MyOt_pWJa1-6OLlmLDzfQQZsuHwU3RMspS6BZha56i4WTexNUmUs2_s6ulk2z4hntdxTIVMYQ41NFeFiwft-5jN1IjK7gJKU-JqTESg4tw1LkqIrhDp2nDAh5Dq7i3-y5pVE4MGVQ0lGK9jPbNlpdzTxuGP2AfytXhlH45250TOKEMnk9af3w0mFD7lmhFDivRsio1NQ8BiLWWvRy0ULeZLcXicdkAIgscqnBegawWeX"/>
+</a>
+</div>
+<div class="flex items-center gap-stack-md">
+<a href="../acceso_elite_premium/code.html" class="flex items-center justify-center hover:opacity-80 transition-opacity"><span class="material-symbols-outlined text-primary cursor-pointer" data-icon="shopping_bag">shopping_bag</span></a>
+</div>
+</header>
+<main class="max-w-screen-xl mx-auto pb-32">
+<!-- Search Section -->
+<section class="px-container-margin pt-stack-lg">
+<div class="relative group">
+<span class="material-symbols-outlined absolute left-4 top-1/2 -translate-y-1/2 text-secondary" data-icon="search">search</span>
+<input class="w-full bg-surface-container-low border-none rounded-DEFAULT h-14 pl-12 pr-4 font-headline-md italic text-headline-md focus:ring-1 focus:ring-urgent-red outline-none transition-all placeholder:text-muted-silver/60" placeholder="Busca marcas, prendas..." type="text"/>
+</div>
+</section>
+<!-- Quick Filters -->
+<section class="mt-stack-lg overflow-x-auto hide-scrollbar px-container-margin">
+<div class="flex gap-stack-sm whitespace-nowrap pb-2">
+<button class="px-4 py-2 border border-muted-silver text-label-caps font-label-caps hover:border-on-surface transition-colors active-filter">FALABELLA</button>
+<button class="px-4 py-2 border border-muted-silver text-label-caps font-label-caps hover:border-on-surface transition-colors">STUDIO F</button>
+<button class="px-4 py-2 border border-muted-silver text-label-caps font-label-caps hover:border-on-surface transition-colors">KOAJ</button>
+<div class="w-px h-6 bg-muted-silver self-center mx-2"></div>
+<button class="px-4 py-2 border border-muted-silver text-label-caps font-label-caps hover:border-on-surface transition-colors">TALLA S</button>
+<button class="px-4 py-2 border border-muted-silver text-label-caps font-label-caps hover:border-on-surface transition-colors">TALLA M</button>
+<div class="w-px h-6 bg-muted-silver self-center mx-2"></div>
+<button class="px-4 py-2 border border-muted-silver text-label-caps font-label-caps text-urgent-red border-urgent-red/30 hover:bg-urgent-red/5 transition-colors">50% + DTO</button>
+</div>
+</section>
+<!-- Búsquedas Tendencia -->
+<section class="mt-section-gap px-container-margin">
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile mb-stack-md">Búsquedas Tendencia</h2>
+<div class="flex flex-wrap gap-stack-sm">
+<span class="px-4 py-2 bg-surface-container rounded-full text-label-sm font-label-sm hover:bg-surface-container-highest cursor-pointer transition-colors">VESTIDOS MIDI</span>
+<span class="px-4 py-2 bg-surface-container rounded-full text-label-sm font-label-sm hover:bg-surface-container-highest cursor-pointer transition-colors">ZARA HOME</span>
+<span class="px-4 py-2 bg-surface-container rounded-full text-label-sm font-label-sm hover:bg-surface-container-highest cursor-pointer transition-colors">BOTINES CUERO</span>
+<span class="px-4 py-2 bg-surface-container rounded-full text-label-sm font-label-sm hover:bg-surface-container-highest cursor-pointer transition-colors">CHAQUETAS DENIM</span>
+<span class="px-4 py-2 bg-surface-container rounded-full text-label-sm font-label-sm hover:bg-surface-container-highest cursor-pointer transition-colors">BLUSAS SEDA</span>
+</div>
+</section>
+<!-- Categorías Bento Grid -->
+<section class="mt-section-gap px-container-margin">
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile mb-stack-md">Categorías</h2>
+<div class="grid grid-cols-2 md:grid-cols-4 gap-gutter-grid h-[400px] md:h-[300px]">
+<!-- Mujer -->
+<div class="relative group overflow-hidden bg-muted-silver row-span-2 md:row-span-1">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="A sophisticated woman in a minimalist high-fashion editorial pose, wearing a structured red blazer against a clean off-white background. The lighting is crisp and editorial, highlighting the premium fabric texture. The image has a luxury magazine aesthetic with high-contrast shadows and a professional studio feel." src="https://lh3.googleusercontent.com/aida-public/AB6AXuA8DxmNaAhcjqwTnHd9WlXoGq1M85Eppf7DP95FNIAGtEOcVA31O0Rkhkh82zRPMvydsQjpgfcHnKFHcXn_XZBEZtQ6ebIjo_ggh0RqNizA-XRtnophG-J370bfF2u4uOTr-XRpdKDCgrT5z47M3hhe9A2ThElNL2qRfaU7Ctkcy5Q644G1R7bcTWZNocx3e7cMadwQaXmKHcYjFQwduwumyV1xA7q8tB-lpnuHMr9uvjOEjEjevqqYhD0xId6q83SS55QRQwAoMsKl"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+<p class="absolute bottom-4 left-4 text-white font-label-caps text-label-caps">MUJER</p>
+</div>
+<!-- Hombre -->
+<div class="relative group overflow-hidden bg-muted-silver">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="A modern male model featuring a clean-cut streetwear look with a deep onyx overcoat and neutral-toned knitwear. The setting is a minimalist urban environment with soft, high-key natural lighting. The color palette is restricted to blacks, whites, and greys, reflecting a high-end fashion aggregator's aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuATlfYBlGqFqnzeuKve_gz29dP5UaUqRWg1pUqzbhLmn4TOLWeF1jIa9GXQCaljTrbnA7hZwUC0tbSiAX-uHC4yNxegHw-U_PyUMQ-6F5UO94USTaOj4qBeQbtuAXAVd-MlpEEkeyc36x9UFbRTgAZOn225CWCXsgaCxqa7EuycQT1GErsjUd2YCi-I13klT4ZyDgwGjCLkAj16yiA__SStqdK5zr5RcnF8TIVrcMrQBLgX9EAw0STs57sSotnHloHo-tjvq8nsW71Y"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+<p class="absolute bottom-4 left-4 text-white font-label-caps text-label-caps">HOMBRE</p>
+</div>
+<!-- Accesorios -->
+<div class="relative group overflow-hidden bg-muted-silver">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="Close-up shot of a luxury leather handbag in a muted silver tone, placed on a white marble surface. The lighting is diffused and professional, creating soft reflections on the leather. The overall mood is quiet luxury and sophisticated fashion retail, emphasizing high-quality product photography." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBiYWQB5eM05myz_mTfCpKX_PLsg1zhgKu2opwNctSYf3F6l-LujVk9BuHw0fm3gXGZzj8U5Iv0nJ9SL0EcbvTCf4kuLCbQsquu9g-NfxFVJSFj_k5CVYSihAhHHdA3kvIZdK4bS4aa_zdalf-dGDXsm5BC6-4iPv1PHvoPHa5B7NLAh7mkBAOnrbTWkfIHpzmLd6Pp5F9JnVjTZ65_-Wj6EofCr03i0kHAKo1GTQ0vkF3AIig0U293d0KcbGHVl2zgq-09XpOGUgQf"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+<p class="absolute bottom-4 left-4 text-white font-label-caps text-label-caps">ACCESORIOS</p>
+</div>
+<!-- Premium -->
+<a href="../acceso_elite_premium/code.html" class="relative group overflow-hidden bg-muted-silver col-span-1 md:col-span-1 border-2 border-urgent-red/20 block">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="Avant-garde high-fashion editorial featuring a model in a complex metallic dress. The scene is illuminated by dramatic spotlights against a dark, moody background, creating high contrast. Red accents in the lighting create a sense of urgency and exclusivity consistent with a premium fashion brand identity." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD9J8rbODls9rjs_rWzKDAZR8PKISfu_uSBnNhJr9nS1nx9V2Tyap426UXmfw-vTsRb60Te8fi_Nqixot9txItMh8xSAG9Ii0eXT6DnDzxpHmce4m8PcuD1tz53C33EgAnXSwiBNX4p3jrlX-vv8Tf4qM-j7pqSMSVO6O-FXCrX4f-MEMxmC2IdifQj6c2AfYHRS4YvVZ8EMPQCUlhOIwA3bAujNzANJ1JiLX4zb6vxxlTzy7M8Ig9BXRIntA003dDHBA_V4q0saj7p"/>
+<div class="absolute inset-0 bg-gradient-to-t from-urgent-red/40 to-transparent"></div>
+<p class="absolute bottom-4 left-4 text-white font-label-caps text-label-caps">PREMIUM</p>
+</a>
+</div>
+</section>
+<!-- Initial Suggestions / Results -->
+<section class="mt-section-gap px-container-margin">
+<div class="flex justify-between items-baseline mb-stack-md">
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile">Recomendados para ti</h2>
+<span class="text-label-caps font-label-caps text-secondary underline cursor-pointer">VER TODO</span>
+</div>
+<div class="grid grid-cols-2 gap-gutter-grid">
+<!-- Product 1 -->
+<a href="../detalle_de_producto_editorial/code.html" class="flex flex-col group cursor-pointer block">
+<div class="relative aspect-[3/4] overflow-hidden bg-surface-container-low mb-stack-sm">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Full-length editorial photo of a beige pleated midi dress on a model in a bright, sun-drenched minimalist studio. The lighting is airy and high-key, highlighting the fluid movement of the fabric. The background is a clean white, reinforcing a professional fashion lookbook aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuB62-dhp6G2TH9HBg1iS3Pg7xuxCCNQqCMtXvVSPQ7xWJPA8B67D6Daxhyzz5O-xy0f7BpnzZjaqEZ9qg4XKCtIrGeAZWs002tfT5Ut4AeXpawRTM1gCGnDRUD2D5mrywMti7UG-RvVu9Cs1EBqHO7nLvRo-3xOCo8tOOWc62OTvq7yp6Ow1oK1Ym9utURsDmRs1ollulDdhTJI5Khfe-28NasguqBlyOxzYBrgSAU0A71QtK6Vy9-FMnnmZDxZLGLh7y3wO3xPkKz1"/>
+<span class="absolute top-2 right-2 bg-urgent-red text-white text-label-caps font-label-caps px-2 py-1">-45%</span>
+</div>
+<h3 class="font-body-md text-body-md text-secondary line-clamp-1">Mango • Vestido Plisado</h3>
+<div class="flex items-center gap-2 mt-1">
+<span class="font-headline-md text-headline-md text-on-surface">$149.900</span>
+<span class="text-label-sm font-label-sm text-secondary line-through">$272.500</span>
+</div>
+</a>
+<!-- Product 2 -->
+<a href="../detalle_de_producto_editorial/code.html" class="flex flex-col group cursor-pointer block">
+<div class="relative aspect-[3/4] overflow-hidden bg-surface-container-low mb-stack-sm">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Editorial product shot of minimalist leather Chelsea boots in a rich chocolate brown, presented against a clean architectural background. Sharp shadows and direct lighting emphasize the premium leather texture. The mood is sophisticated and masculine, aligning with a high-end discount fashion platform." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBTSlPld_R8mDYh-NsgVxsNOwkZS9CqmeqqM_HQ_Q-zMlVxk13mWJ6NdtSEL6ccfNKvOwuz6Jgecy_0AJVSaXh0EsL3AzhijdZwp7gwj8R0cJ_xPummtJpogjxoG4peL6FR0frbppZNAoyzUztkgz7a_PjouZf-wUe_vD8RjgptkHh13SIMkbHbvklHhjms9S3B8nzXIGFkIlFjqCqFMAid363-tjqVhJBQ3x8D7DsVHX_Bsiw_DZBuAWLwAPKNmrK5NuXmp68Cxf2Z"/>
+<span class="absolute top-2 right-2 bg-urgent-red text-white text-label-caps font-label-caps px-2 py-1">-60%</span>
+</div>
+<h3 class="font-body-md text-body-md text-secondary line-clamp-1">Studio F • Botín Cuero</h3>
+<div class="flex items-center gap-2 mt-1">
+<span class="font-headline-md text-headline-md text-on-surface">$189.000</span>
+<span class="text-label-sm font-label-sm text-secondary line-through">$472.500</span>
+</div>
+</a>
+</div>
+</section>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 left-0 w-full flex justify-around items-center py-stack-sm bg-surface border-t border-muted-silver pb-safe z-50">
+<a class="flex flex-col items-center justify-center text-secondary hover:text-primary transition-colors" href="../feed_de_descuentos_editorial/code.html">
+<span class="material-symbols-outlined" data-icon="home">home</span>
+<span class="font-label-sm text-label-sm">Home</span>
+</a>
+<a class="flex flex-col items-center justify-center text-primary font-bold translate-y-[-2px] transition-transform duration-200" href="code.html">
+<span class="material-symbols-outlined" data-icon="search" style="font-variation-settings: 'FILL' 1;">search</span>
+<span class="font-label-sm text-label-sm">Search</span>
+</a>
+<a class="flex flex-col items-center justify-center text-secondary hover:text-primary transition-colors" href="#">
+<span class="material-symbols-outlined" data-icon="favorite">favorite</span>
+<span class="font-label-sm text-label-sm">Favorites</span>
+</a>
+<a class="flex flex-col items-center justify-center text-secondary hover:text-primary transition-colors" href="../acceso_elite_premium/code.html">
+<span class="material-symbols-outlined" data-icon="person">person</span>
+<span class="font-label-sm text-label-sm">Profile</span>
+</a>
+</nav>
+<script>
+        // Micro-interaction for filter buttons
+        document.querySelectorAll('button').forEach(btn => {
+            btn.addEventListener('click', function() {
+                if(this.classList.contains('font-label-caps')) {
+                    this.classList.toggle('active-filter');
+                    this.style.transform = 'scale(0.95)';
+                    setTimeout(() => {
+                        this.style.transform = 'scale(1)';
+                    }, 150);
+                }
+            });
+        });
+
+        // Search bar focus effect
+        const searchInput = document.querySelector('input[type="text"]');
+        searchInput.addEventListener('focus', () => {
+            searchInput.parentElement.classList.add('shadow-lg', 'shadow-primary/5');
+        });
+        searchInput.addEventListener('blur', () => {
+            searchInput.parentElement.classList.remove('shadow-lg', 'shadow-primary/5');
+        });
+    </script>
+</body></html>

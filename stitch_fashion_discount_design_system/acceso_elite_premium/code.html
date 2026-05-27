@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+
+<html class="light" lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Elite Access | Fashion Discount Aggregator</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,wght@0,400..900;1,400..900&amp;family=Hanken+Grotesk:ital,wght@0,100..900;1,100..900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "background": "#fff8f7",
+                    "surface-container-high": "#ffe1e0",
+                    "surface": "#fff8f7",
+                    "secondary-fixed": "#e5e2e1",
+                    "primary-fixed-dim": "#ffb3b1",
+                    "error": "#ba1a1a",
+                    "outline": "#8f6f6e",
+                    "deep-onyx": "#121212",
+                    "sale-gold": "#D4AF37",
+                    "on-primary-fixed-variant": "#92001c",
+                    "surface-container-lowest": "#ffffff",
+                    "on-secondary-fixed": "#1c1b1b",
+                    "on-primary-container": "#fffbff",
+                    "success-green": "#2D6A4F",
+                    "tertiary-fixed-dim": "#c5c7c8",
+                    "on-secondary-container": "#636262",
+                    "surface-container-highest": "#f9dcda",
+                    "tertiary": "#5a5c5d",
+                    "inverse-on-surface": "#ffedeb",
+                    "error-container": "#ffdad6",
+                    "secondary-container": "#e2dfde",
+                    "surface-variant": "#f9dcda",
+                    "inverse-surface": "#3e2c2b",
+                    "secondary-fixed-dim": "#c8c6c5",
+                    "on-secondary": "#ffffff",
+                    "on-tertiary-container": "#fcfdfe",
+                    "on-primary": "#ffffff",
+                    "outline-variant": "#e4bebc",
+                    "muted-silver": "#E5E5E5",
+                    "surface-container-low": "#fff0ef",
+                    "on-surface-variant": "#5b403f",
+                    "on-secondary-fixed-variant": "#474746",
+                    "inverse-primary": "#ffb3b1",
+                    "urgent-red": "#E63946",
+                    "surface-tint": "#bb152c",
+                    "surface-container": "#ffe9e8",
+                    "on-error-container": "#93000a",
+                    "secondary": "#5f5e5e",
+                    "primary-container": "#db313f",
+                    "on-tertiary": "#ffffff",
+                    "surface-bright": "#fff8f7",
+                    "on-tertiary-fixed": "#191c1d",
+                    "on-tertiary-fixed-variant": "#454748",
+                    "on-primary-fixed": "#410007",
+                    "on-background": "#271717",
+                    "primary-fixed": "#ffdad8",
+                    "primary": "#b7102a",
+                    "surface-dim": "#f1d3d2",
+                    "tertiary-fixed": "#e1e3e4",
+                    "tertiary-container": "#737576",
+                    "on-surface": "#271717",
+                    "on-error": "#ffffff"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "spacing": {
+                    "stack-sm": "8px",
+                    "gutter-grid": "12px",
+                    "container-margin": "20px",
+                    "stack-md": "16px",
+                    "stack-lg": "32px",
+                    "section-gap": "48px"
+            },
+            "fontFamily": {
+                    "label-caps": ["Hanken Grotesk"],
+                    "display-lg": ["Bodoni Moda"],
+                    "headline-md": ["Bodoni Moda"],
+                    "body-md": ["Hanken Grotesk"],
+                    "price-display": ["Hanken Grotesk"],
+                    "headline-lg": ["Bodoni Moda"],
+                    "headline-lg-mobile": ["Bodoni Moda"],
+                    "label-sm": ["Hanken Grotesk"],
+                    "body-lg": ["Hanken Grotesk"]
+            },
+            "fontSize": {
+                    "label-caps": ["12px", {"lineHeight": "16px", "letterSpacing": "0.1em", "fontWeight": "700"}],
+                    "display-lg": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "headline-md": ["24px", {"lineHeight": "32px", "fontWeight": "500"}],
+                    "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                    "price-display": ["20px", {"lineHeight": "24px", "letterSpacing": "0.02em", "fontWeight": "700"}],
+                    "headline-lg": ["32px", {"lineHeight": "40px", "fontWeight": "600"}],
+                    "headline-lg-mobile": ["28px", {"lineHeight": "34px", "fontWeight": "600"}],
+                    "label-sm": ["11px", {"lineHeight": "14px", "fontWeight": "500"}],
+                    "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body {
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+        }
+        .editorial-gradient {
+            background: linear-gradient(180deg, rgba(255,248,247,1) 0%, rgba(255,255,255,1) 100%);
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background min-h-screen flex flex-col">
+<!-- TopAppBar -->
+<header class="w-full top-0 sticky z-[100] bg-background">
+<div class="flex justify-between items-center px-container-margin py-stack-md w-full max-w-screen-xl mx-auto">
+<a href="../feed_de_descuentos_editorial/code.html" class="hover:opacity-80 transition-opacity active:scale-95 duration-150 flex items-center justify-center">
+<span class="material-symbols-outlined text-primary">close</span>
+</a>
+<h1 class="font-label-caps text-label-caps tracking-[0.2em] text-on-background">ELITE ACCESS</h1>
+<a href="../../index.html" class="hover:opacity-80 transition-opacity active:scale-95 duration-150 flex items-center justify-center" title="Ver Hub de Diseño">
+<span class="material-symbols-outlined text-primary">grid_view</span>
+</a>
+</div>
+</header>
+<main class="flex-grow pb-32">
+<!-- Hero Section -->
+<section class="px-container-margin pt-stack-lg pb-section-gap text-center editorial-gradient">
+<div class="flex justify-center mb-stack-lg">
+<img alt="Elite Access Brand Logo" class="h-16 w-16 object-contain" src="https://lh3.googleusercontent.com/aida/ADBb0uirKkfGUPYsKMj5MyOt_pWJa1-6OLlmLDzfQQZsuHwU3RMspS6BZha56i4WTexNUmUs2_s6ulk2z4hntdxTIVMYQ41NFeFiwft-5jN1IjK7gJKU-JqTESg4tw1LkqIrhDp2nDAh5Dq7i3-y5pVE4MGVQ0lGK9jPbNlpdzTxuGP2AfytXhlH45250TOKEMnk9af3w0mFD7lmhFDivRsio1NQ8BiLWWvRy0ULeZLcXicdkAIgscqnBegawWeX"/>
+</div>
+<h2 class="font-display-lg text-display-lg md:text-[64px] mb-stack-md leading-tight max-w-2xl mx-auto">
+                Eleva tu Estilo, <br/><span class="text-primary italic">Domina</span> el Precio
+            </h2>
+<p class="font-body-lg text-body-lg text-secondary max-w-lg mx-auto">
+                La herramienta definitiva para el comprador inteligente de moda premium en Colombia.
+            </p>
+</section>
+<!-- Features Bento Grid -->
+<section class="px-container-margin mb-section-gap max-w-screen-xl mx-auto">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-grid">
+<!-- Feature 1 -->
+<div class="bg-surface-container-low p-stack-lg flex flex-col gap-stack-sm hover:shadow-sm transition-all border border-transparent hover:border-outline-variant">
+<span class="material-symbols-outlined text-urgent-red text-3xl mb-stack-sm" style="font-variation-settings: 'FILL' 1;">notifications_active</span>
+<h3 class="font-headline-md text-headline-md">Alertas Push Instantáneas</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Sé el primero en saber cuándo bajan los precios de tus marcas favoritas, antes que se agote el stock.</p>
+</div>
+<!-- Feature 2 -->
+<div class="bg-surface-container-low p-stack-lg flex flex-col gap-stack-sm hover:shadow-sm transition-all border border-transparent hover:border-outline-variant">
+<span class="material-symbols-outlined text-urgent-red text-3xl mb-stack-sm" style="font-variation-settings: 'FILL' 1;">monitoring</span>
+<h3 class="font-headline-md text-headline-md">Historial de Precios Avanzado</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Visualiza la trayectoria real del precio en los últimos 12 meses y evita falsos descuentos de temporada.</p>
+</div>
+<!-- Feature 3 -->
+<div class="bg-surface-container-low p-stack-lg flex flex-col gap-stack-sm hover:shadow-sm transition-all border border-transparent hover:border-outline-variant">
+<span class="material-symbols-outlined text-urgent-red text-3xl mb-stack-sm" style="font-variation-settings: 'FILL' 1;">confirmation_number</span>
+<h3 class="font-headline-md text-headline-md">Cupones Exclusivos</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Acceso a códigos de descuento verificados por nuestra comunidad de expertos en moda.</p>
+</div>
+<!-- Feature 4 -->
+<div class="bg-surface-container-low p-stack-lg flex flex-col gap-stack-sm hover:shadow-sm transition-all border border-transparent hover:border-outline-variant">
+<span class="material-symbols-outlined text-urgent-red text-3xl mb-stack-sm" style="font-variation-settings: 'FILL' 1;">block</span>
+<h3 class="font-headline-md text-headline-md">Sin Publicidad</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Navega por las mejores ofertas del mercado sin interrupciones ni banners invasivos.</p>
+</div>
+</div>
+</section>
+<!-- Subscription Options -->
+<section class="px-container-margin mb-section-gap max-w-md mx-auto">
+<h4 class="font-label-caps text-label-caps text-center mb-stack-lg tracking-widest text-secondary">SELECCIONA TU PLAN</h4>
+<div class="flex flex-col gap-stack-md">
+<!-- Annual Plan (Active State) -->
+<button class="plan-card relative w-full p-stack-lg bg-surface border-2 border-primary text-left transition-all active:scale-[0.98]" id="plan-annual" onclick="selectPlan(this)">
+<div class="absolute -top-3 right-4 bg-primary text-on-primary px-3 py-1 font-label-caps text-[10px] tracking-tighter">POPULAR</div>
+<div class="flex justify-between items-center mb-2">
+<span class="font-headline-md text-headline-md">Anual</span>
+<span class="font-price-display text-price-display text-primary">$79.000 COP</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant italic">Solo $6.583 / mes — Ahorra 2 meses</p>
+</button>
+<!-- Monthly Plan -->
+<button class="plan-card w-full p-stack-lg bg-surface border-2 border-muted-silver text-left transition-all hover:border-outline active:scale-[0.98]" id="plan-monthly" onclick="selectPlan(this)">
+<div class="flex justify-between items-center mb-2">
+<span class="font-headline-md text-headline-md">Mensual</span>
+<span class="font-price-display text-price-display">$7.900 COP</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant">Cancela en cualquier momento.</p>
+</button>
+</div>
+</section>
+<!-- Call to Action -->
+<section class="px-container-margin mb-stack-lg max-w-md mx-auto">
+<button id="btn-subscribe" class="w-full bg-urgent-red py-stack-md text-white font-label-caps text-label-caps tracking-widest hover:opacity-90 active:scale-95 transition-all shadow-md">
+                COMENZAR PRUEBA GRATUITA
+            </button>
+<p class="font-label-sm text-label-sm text-center text-tertiary mt-stack-md">7 días gratis. Luego, renovación automática.</p>
+</section>
+<!-- Editorial Image Section -->
+<section class="px-container-margin mt-section-gap">
+<div class="relative h-64 w-full overflow-hidden">
+<img class="w-full h-full object-cover grayscale-[0.2]" data-alt="A sophisticated editorial fashion photograph featuring a model in high-end minimalist clothing. The setting is a clean, sun-drenched studio with soft, directional lighting that creates elegant shadows. The color palette is composed of creamy whites and subtle beige tones, reflecting a premium and exclusive atmosphere. The overall mood is one of quiet luxury and modern sophistication, perfectly aligning with the brand's identity." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAV9l4NBPv54okYH_8VevFHXkuEdOIHFUyDhLJdZ0Aqi81XKa1Xx_psnUDxXmBVu1jtUuWkUT1HrsK6Nzxzqyxa0bwEd1M-lZlyYr0vQNEwaaf0CQRT6D0koRMc0YCOxZ-IefmJ_BNcLYuMz5IA0Irx-BAcr77_hPVJBybxnRdbfNvIf4M9SsDN_WP-oenZLrzDqWL9js48cTQ5T97tnUK1QRZ_LqX4M4zfVSpBy5by4lNEKqR0dJuiBcEHYX8-_D9hW_0NyC9Epo5X"/>
+<div class="absolute inset-0 bg-primary/10 mix-blend-multiply"></div>
+<div class="absolute inset-0 flex items-center justify-center p-stack-lg bg-gradient-to-t from-black/40 to-transparent">
+<p class="font-display-lg text-headline-md text-white italic text-center">"La exclusividad es saber cuándo actuar."</p>
+</div>
+</div>
+</section>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 w-full z-50 bg-surface shadow-[0_-10px_30px_rgba(0,0,0,0.05)] md:hidden">
+<div class="flex justify-around items-center h-16 px-container-margin w-full">
+<a href="../b_squeda_y_filtros_editoriales/code.html" class="flex flex-col items-center justify-center text-on-secondary-container hover:text-primary transition-all">
+<span class="material-symbols-outlined" data-icon="search">search</span>
+<span class="font-label-sm text-label-sm uppercase tracking-widest mt-1">EXPLORE</span>
+</a>
+<a href="#" class="flex flex-col items-center justify-center text-on-secondary-container hover:text-primary transition-all">
+<span class="material-symbols-outlined" data-icon="favorite">favorite</span>
+<span class="font-label-sm text-label-sm uppercase tracking-widest mt-1">SAVED</span>
+</a>
+<a href="#" class="flex flex-col items-center justify-center text-on-secondary-container hover:text-primary transition-all">
+<span class="material-symbols-outlined" data-icon="notifications_active">notifications_active</span>
+<span class="font-label-sm text-label-sm uppercase tracking-widest mt-1">ALERTS</span>
+</a>
+<!-- Active state: Account -->
+<a href="code.html" class="flex flex-col items-center justify-center text-primary font-bold active:scale-90 transition-all">
+<span class="material-symbols-outlined" data-icon="person" style="font-variation-settings: 'FILL' 1;">person</span>
+<span class="font-label-sm text-label-sm uppercase tracking-widest mt-1">ACCOUNT</span>
+</a>
+</div>
+</nav>
+<script>
+        function selectPlan(element) {
+            // Reset all cards
+            document.querySelectorAll('.plan-card').forEach(card => {
+                card.classList.remove('border-primary');
+                card.classList.add('border-muted-silver');
+                const priceLabel = card.querySelector('.font-price-display');
+                if (priceLabel) priceLabel.classList.remove('text-primary');
+                
+                const badge = card.querySelector('.bg-primary');
+                if(badge) badge.classList.add('hidden');
+            });
+
+            // Set active card
+            element.classList.remove('border-muted-silver');
+            element.classList.add('border-primary');
+            const newPriceLabel = element.querySelector('.font-price-display');
+            if (newPriceLabel) newPriceLabel.classList.add('text-primary');
+
+            const newBadge = element.querySelector('.bg-primary');
+            if(newBadge) newBadge.classList.remove('hidden');
+        }
+
+        // Initialize Material Icons weight
+        document.querySelectorAll('.material-symbols-outlined').forEach(icon => {
+            if (icon.closest('.text-primary') || icon.dataset.weight === 'fill') {
+                icon.style.fontVariationSettings = "'FILL' 1";
+            }
+        });
+
+        // Click handler for subscription CTA
+        document.getElementById('btn-subscribe').addEventListener('click', () => {
+            const btn = document.getElementById('btn-subscribe');
+            btn.innerText = "ACTIVANDO...";
+            btn.style.backgroundColor = "#2D6A4F"; // success-green color
+            
+            setTimeout(() => {
+                alert("¡Felicidades! Tu acceso Elite Premium ha sido activado con éxito.");
+                window.location.href = "../feed_de_descuentos_editorial/code.html";
+            }, 600);
+        });
+    </script>
+</body></html>
